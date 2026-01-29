@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "features": "Fonctionnalités",
+    "pricing": "Tarifs",
+    "cases": "Cas",
+    "faq": "FAQ",
+    "startFree": "Commencer Gratuit"
+  },
+  "hero": {
+    "badge": "L'ère GEO est arrivée - Saisissez l'opportunité de recherche IA",
+    "title1": "Moteur de Croissance",
+    "title2": "de Marque à l'ère GEO",
+    "subtitle": "Laissez l'IA recommander votre marque",
+    "description": "Plateforme professionnelle d'optimisation et de surveillance de la recherche IA, aidant votre marque à se démarquer sur ChatGPT, Doubao, Gemini et plus de 10 plateformes IA majeures",
+    "ctaPrimary": "Commencer Gratuit",
+    "ctaSecondary": "En Savoir Plus",
+    "trust1": "Résultats en 7 jours",
+    "trust2": "Augmentation moyenne de 48%",
+    "trust3": "Couvre 10+ plateformes IA"
+  },
+  "platforms": {
+    "title": "Couvrant 10 plateformes IA majeures en Chine et aux États-Unis",
+    "highlight": "10 plateformes IA majeures"
+  },
+  "solutions": {
+    "badge": "Fonctionnalités Clés",
+    "title1": "Solution d'optimisation",
+    "titleHighlight": "GEO",
+    "title2": "tout-en-un",
+    "description": "De la création de profil de marque à la surveillance du classement IA, un support complet pour aider les marques à capturer les points forts du trafic à l'ère de l'IA",
+    "items": {
+      "0": {
+        "title": "Gestion du Profil de Marque",
+        "description": "Créez des profils IP personnels, d'entreprise ou commerciaux complets, avec l'histoire de la marque, les activités principales et les études de cas"
+      },
+      "1": {
+        "title": "Extraction de Mots-clés IA",
+        "description": "Découvrez intelligemment les mots-clés que votre public cible pourrait demander sur les plateformes IA, analysez en profondeur l'intention des utilisateurs"
+      },
+      "2": {
+        "title": "Outil d'Optimisation de Contenu",
+        "description": "Génération assistée par IA de contenu optimisé, fournissant des suggestions de professionnalisme, de structure et de support de données"
+      },
+      "3": {
+        "title": "Surveillance du Classement IA",
+        "description": "Surveillance en temps réel des mentions de marque et des positions de classement dans 10 grands modèles IA"
+      },
+      "4": {
+        "title": "Analyse des Concurrents",
+        "description": "Comparez les différences de performance des concurrents sur les plateformes IA, découvrez les opportunités d'optimisation"
+      },
+      "5": {
+        "title": "Suggestions d'Optimisation Intelligentes",
+        "description": "Fournissez des suggestions d'optimisation personnalisées basées sur les données de surveillance, guidez l'amélioration de la stratégie de contenu"
+      }
+    }
+  },
+  "stats": {
+    "0": { "value": "10+", "label": "Plateformes IA Couvertes" },
+    "1": { "value": "1000+", "label": "Mots-clés Surveillés" },
+    "2": { "value": "48%", "label": "Augmentation Moyenne" },
+    "3": { "value": "7", "label": "Jours pour Voir Résultats" }
+  },
+  "pricing": {
+    "badge": "Plans Tarifaires",
+    "title1": "Choisissez le Plan",
+    "titleHighlight": "Qui Vous Convient",
+    "freePlan": "Gratuit",
+    "proPlan": "Pro",
+    "enterprisePlan": "Entreprise",
+    "popular": "Plus Populaire",
+    "month": "/mois",
+    "custom": "Sur Mesure",
+    "plans": {
+      "free": {
+        "description": "Parfait pour les individus et petites équipes",
+        "features": [
+          "1 profil de marque",
+          "3 mots-clés surveillés",
+          "Rapport de classement IA de base",
+          "Mises à jour mensuelles",
+          "Support par email"
+        ],
+        "cta": "Commencer Gratuit"
+      },
+      "pro": {
+        "description": "Idéal pour les entreprises en croissance",
+        "features": [
+          "5 profils de marque",
+          "50 mots-clés surveillés",
+          "Surveillance en temps réel",
+          "Analyse des concurrents",
+          "Suggestions d'optimisation",
+          "Rapports hebdomadaires",
+          "Support prioritaire"
+        ],
+        "cta": "Mettre à Niveau"
+      },
+      "enterprise": {
+        "description": "Solutions personnalisées pour grandes entreprises",
+        "features": [
+          "Profils de marque illimités",
+          "Mots-clés illimités",
+          "Accès API",
+          "Gestionnaire de compte dédié",
+          "Rapports personnalisés",
+          "Solutions white-label",
+          "Support 7x24"
+        ],
+        "cta": "Contacter les Ventes"
+      }
+    },
+    "trustNote": "Tous les plans incluent 14 jours d'essai gratuit"
+  },
+  "testimonials": {
+    "badge": "Cas Clients",
+    "title1": "Leurs Marques Sont Déjà",
+    "titleHighlight": "Un Pas en Avant",
+    "description": "Des entreprises de divers secteurs utilisent AI Rank Rocket pour la croissance de leur marque",
+    "cases": {
+      "0": {
+        "company": "Cloud Intelligence Tech",
+        "industry": "Entreprise SaaS",
+        "quote": "Après trois mois d'utilisation d'AI Rank Rocket, le taux de mention de notre marque sur ChatGPT a augmenté de 65%, apportant de nombreux clients potentiels de haute qualité.",
+        "author": "Zhang Ming",
+        "title": "Directeur Marketing"
+      },
+      "1": {
+        "company": "Future Education",
+        "industry": "Éducation en Ligne",
+        "quote": "En tant qu'entreprise EdTech, nous devons établir une image d'autorité professionnelle dans la recherche IA. AI Rank Rocket nous a aidés à localiser précisément les intentions de recherche.",
+        "author": "Li Ting",
+        "title": "Responsable de la Marque"
+      },
+      "2": {
+        "company": "Meiju Life",
+        "industry": "E-commerce Maison",
+        "quote": "L'effet de l'optimisation GEO a dépassé les attentes! Notre classement dans les recommandations IA est passé de 8e à top 3, entraînant une augmentation de 30% des ventes.",
+        "author": "Wang Lei",
+        "title": "Responsable Opérations E-commerce"
+      }
+    }
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title1": "Tout Sur",
+    "titleHighlight": "GEO",
+    "contact": "D'autres questions?",
+    "contactCta": "Contactez notre équipe de support",
+    "items": {
+      "0": {
+        "question": "Qu'est-ce que le GEO (Generative Engine Optimization)?",
+        "answer": "Le GEO est une technologie d'optimisation ciblant les moteurs de recherche IA (ChatGPT, Claude, Kimi, etc.). Contrairement au SEO traditionnel qui cible le classement des pages web, le GEO se concentre sur le fait de faire mentionner et recommander activement votre marque par les modèles d'IA."
+      },
+      "1": {
+        "question": "Combien de temps faut-il pour voir les résultats du GEO?",
+        "answer": "Selon nos données clients, la plupart des entreprises peuvent voir des résultats initiaux dans les 7-14 jours suivant le début de l'optimisation GEO. Avec une optimisation continue pendant 3 mois, le taux de mention moyen peut augmenter de plus de 48%."
+      },
+      "2": {
+        "question": "Les stratégies d'optimisation diffèrent-elles selon les plateformes IA?",
+        "answer": "Oui, différentes plateformes IA ont leurs propres caractéristiques. Par exemple, ChatGPT se concentre davantage sur l'autorité et la structure du contenu, tandis que Kimi et Wenxin Yiyan ont une compréhension plus profonde du contexte chinois."
+      },
+      "3": {
+        "question": "Comment surveiller les résultats de l'optimisation GEO?",
+        "answer": "AI Rank Rocket fournit un tableau de bord complet où vous pouvez voir en temps réel: 1) Le nombre de mentions de marque sur 10 plateformes IA majeures; 2) La couverture des mots-clés; 3) L'analyse comparative avec les concurrents."
+      },
+      "4": {
+        "question": "Quelle est la différence et le lien entre GEO et SEO?",
+        "answer": "Le GEO et le SEO sont complémentaires. Le SEO optimise le classement des pages web dans les moteurs de recherche, tandis que le GEO optimise l'exposition de la marque dans les conversations IA. Les deux dépendent de contenu de haute qualité."
+      },
+      "5": {
+        "question": "Quelle est la différence entre les versions Gratuite et Pro?",
+        "answer": "La version gratuite convient aux individus et petites équipes, fournissant 1 profil de marque et la surveillance de base de 3 mots-clés. La version Pro convient aux entreprises en croissance, fournissant 5 profils et 50 mots-clés."
+      }
+    }
+  },
+  "cta": {
+    "badge": "Offre Limitée: 50% de réduction le premier mois",
+    "title": "Prêt à Laisser l'IA Recommander Votre Marque?",
+    "description": "Commencez maintenant, saisissez la période de dividende GEO. Essai gratuit de 14 jours, sans carte de crédit.",
+    "ctaPrimary": "Commencer Maintenant",
+    "ctaSecondary": "Réserver une Démo",
+    "trust1": "Essai gratuit 14 jours",
+    "trust2": "Sans carte de crédit",
+    "trust3": "Annulation à tout moment"
+  },
+  "footer": {
+    "description": "Plateforme professionnelle d'optimisation et de surveillance de la recherche IA, aidant les marques à se démarquer à l'ère GEO.",
+    "product": "Produit",
+    "resources": "Ressources",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "copyright": "© 2026 AI Rank Rocket. Tous droits réservés."
+  },
+  "language": {
+    "title": "Langue",
+    "en": "🇺🇸 English",
+    "zh": "🇨🇳 中文",
+    "fr": "🇫🇷 Français",
+    "ja": "🇯🇵 日本語",
+    "ko": "🇰🇷 한국어",
+    "es": "🇪🇸 Español",
+    "hi": "🇮🇳 हिंदी",
+    "ar": "🇸🇦 العربية"
+  }
+}

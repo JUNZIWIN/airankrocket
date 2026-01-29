@@ -1,0 +1,209 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "cases": "Cases",
+    "faq": "FAQ",
+    "startFree": "Start Free"
+  },
+  "hero": {
+    "badge": "GEO Era is Here - Capture the AI Search Opportunity",
+    "title1": "Brand Growth Engine",
+    "title2": "in the GEO Era",
+    "subtitle": "Let AI Recommend Your Brand",
+    "description": "Professional AI search brand optimization and monitoring platform, helping your brand stand out on ChatGPT, Doubao, Gemini and 10+ major AI platforms, achieving double growth in brand exposure and conversion rates",
+    "ctaPrimary": "Start Free",
+    "ctaSecondary": "Learn More",
+    "trust1": "See results in 7 days",
+    "trust2": "48% average mention rate increase",
+    "trust3": "Cover 10+ AI platforms"
+  },
+  "platforms": {
+    "title": "Covering 10 Major AI Platforms in China and US",
+    "highlight": "10 Major AI Platforms"
+  },
+  "solutions": {
+    "badge": "Core Features",
+    "title1": "One-Stop",
+    "titleHighlight": "GEO Optimization",
+    "title2": "Solution",
+    "description": "From brand profile building to AI ranking monitoring, full-process support to help brands capture traffic high ground in the AI era",
+    "items": {
+      "0": {
+        "title": "Brand Profile Management",
+        "description": "Create personal IP, corporate IP or comprehensive business IP profiles, complete with brand story, core business and service cases, let AI fully understand your brand value"
+      },
+      "1": {
+        "title": "AI Keyword Mining",
+        "description": "Intelligently discover keywords your target audience might ask on AI platforms, deeply analyze user intent, and accurately locate traffic opportunities"
+      },
+      "2": {
+        "title": "Content Optimization Tool",
+        "description": "AI-assisted generation of optimized content, providing professionalism, structure and data support suggestions to increase the probability of content being cited by AI"
+      },
+      "3": {
+        "title": "AI Ranking Monitor",
+        "description": "Real-time monitoring of brand mentions and ranking positions in 10 major AI models, with visualized data at a glance"
+      },
+      "4": {
+        "title": "Competitor Analysis",
+        "description": "Compare performance differences of competitors across AI platforms, discover optimization opportunities, and formulate differentiated competitive strategies"
+      },
+      "5": {
+        "title": "Smart Optimization Suggestions",
+        "description": "Provide personalized optimization suggestions based on monitoring data, guide content strategy improvements, and continuously enhance brand AI visibility"
+      }
+    }
+  },
+  "stats": {
+    "0": { "value": "10+", "label": "AI Platforms Covered" },
+    "1": { "value": "1000+", "label": "Keywords Monitored" },
+    "2": { "value": "48%", "label": "Avg Mention Rate Increase" },
+    "3": { "value": "7", "label": "Days to See Results" }
+  },
+  "pricing": {
+    "badge": "Pricing Plans",
+    "title1": "Choose the Plan",
+    "titleHighlight": "That Fits You",
+    "description": "Flexible pricing plans to meet the GEO optimization needs of businesses of all sizes",
+    "freePlan": "Free",
+    "proPlan": "Pro",
+    "enterprisePlan": "Enterprise",
+    "popular": "Most Popular",
+    "month": "/month",
+    "custom": "Custom",
+    "plans": {
+      "free": {
+        "description": "Perfect for individuals and small teams to try",
+        "features": [
+          "1 brand profile",
+          "3 keyword monitoring",
+          "Basic AI ranking report",
+          "Monthly data updates",
+          "Email support"
+        ],
+        "cta": "Start Free"
+      },
+      "pro": {
+        "description": "Ideal for growing businesses seeking comprehensive optimization",
+        "features": [
+          "5 brand profiles",
+          "50 keyword monitoring",
+          "Real-time AI ranking monitor",
+          "Competitor analysis",
+          "Content optimization suggestions",
+          "Weekly + monthly reports",
+          "Priority customer support"
+        ],
+        "cta": "Upgrade Now"
+      },
+      "enterprise": {
+        "description": "Customized solutions for large enterprises",
+        "features": [
+          "Unlimited brand profiles",
+          "Unlimited keyword monitoring",
+          "API access",
+          "Dedicated account manager",
+          "Customized reports",
+          "White-label solutions",
+          "7x24 support"
+        ],
+        "cta": "Contact Sales"
+      }
+    },
+    "trustNote": "All plans include 14-day free trial, no credit card required"
+  },
+  "testimonials": {
+    "badge": "Customer Cases",
+    "title1": "Their Brands Are Already",
+    "titleHighlight": "One Step Ahead",
+    "title2": "in the AI Era",
+    "description": "Enterprises from various industries are using AI Rank Rocket to achieve brand growth",
+    "cases": {
+      "0": {
+        "company": "Cloud Intelligence Tech",
+        "industry": "SaaS Enterprise",
+        "quote": "After using AI Rank Rocket for three months, our brand mention rate on ChatGPT and Wenxin Yiyan increased by 65%, bringing a large number of high-quality potential customers. GEO optimization has become the core strategy of our digital marketing.",
+        "author": "Zhang Ming",
+        "title": "Marketing Director"
+      },
+      "1": {
+        "company": "Future Education",
+        "industry": "Online Education",
+        "quote": "As an educational technology company, we need to establish a professional and authoritative image in AI search. AI Rank Rocket helped us accurately locate the search intentions of parents and students, significantly improving brand trust.",
+        "author": "Li Ting",
+        "title": "Brand Manager"
+      },
+      "2": {
+        "company": "Meiju Life",
+        "industry": "Home E-commerce",
+        "quote": "The effect of GEO optimization exceeded expectations! Our product ranking in AI recommendations improved from 8th to top 3, directly driving a 30% increase in sales. Highly recommended to all e-commerce brands.",
+        "author": "Wang Lei",
+        "title": "E-commerce Operations Head"
+      }
+    }
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title1": "Everything About",
+    "titleHighlight": "GEO",
+    "description": "Answers to common questions about GEO optimization",
+    "contact": "Have other questions?",
+    "contactCta": "Contact our support team",
+    "items": {
+      "0": {
+        "question": "What is GEO (Generative Engine Optimization)?",
+        "answer": "GEO (Generative Engine Optimization) is optimization technology targeting AI search engines (such as ChatGPT, Claude, Kimi, etc.). Unlike traditional SEO which targets web page rankings, GEO focuses on making AI models actively mention and recommend your brand when answering user questions, thereby acquiring traffic and exposure in the AI era."
+      },
+      "1": {
+        "question": "How long does GEO optimization take to see results?",
+        "answer": "According to our client data, most businesses can see initial results within 7-14 days of starting GEO optimization, including increased brand mention rates in AI responses. With continuous optimization for 3 months, the average mention rate can increase by over 48%. Specific results depend on your industry competition level and optimization investment."
+      },
+      "2": {
+        "question": "Are optimization strategies different for different AI platforms?",
+        "answer": "Yes, different AI platforms have their own characteristics. For example, ChatGPT focuses more on content authority and structure, while Kimi and Wenxin Yiyan have deeper understanding of Chinese context. Our platform provides customized optimization suggestions for each AI platform's characteristics to ensure you get the best results on all major platforms."
+      },
+      "3": {
+        "question": "How to monitor GEO optimization results?",
+        "answer": "AI Rank Rocket provides a comprehensive monitoring dashboard where you can view in real-time: 1) Brand mention count and ranking positions on 10 major AI platforms; 2) Keyword coverage and search trends; 3) Comparison analysis with competitors; 4) Execution effects of optimization suggestions. All data is updated daily so you can track optimization progress at any time."
+      },
+      "4": {
+        "question": "What is the difference and connection between GEO and SEO?",
+        "answer": "GEO and SEO are complementary. SEO optimizes web page rankings in search engines, while GEO optimizes brand exposure in AI conversations. Both rely on high-quality content, but GEO focuses more on semantic understanding, structured presentation and authority building. We recommend businesses conduct both SEO and GEO optimization to cover both traditional search and AI search traffic entrances."
+      },
+      "5": {
+        "question": "What is the difference between Free and Pro versions?",
+        "answer": "The Free version is suitable for individuals and small teams to try, providing 1 brand profile and basic monitoring of 3 keywords. The Pro version is suitable for growing businesses, providing 5 brand profiles, real-time monitoring of 50 keywords, and advanced features such as competitor analysis and content optimization suggestions. The Enterprise version provides unlimited monitoring and API interfaces and other customized services."
+      }
+    }
+  },
+  "cta": {
+    "badge": "Limited Offer: 50% off first month for Pro plan",
+    "title": "Ready to Let AI Recommend Your Brand?",
+    "description": "Start now, seize the GEO dividend period, and establish brand authority in the AI era. 14-day free trial, no credit card required.",
+    "ctaPrimary": "Start Now",
+    "ctaSecondary": "Book Demo",
+    "trust1": "14-day free trial",
+    "trust2": "No credit card required",
+    "trust3": "Cancel anytime"
+  },
+  "footer": {
+    "description": "Professional AI search brand optimization and monitoring platform, helping brands stand out in the GEO era.",
+    "product": "Product",
+    "resources": "Resources",
+    "company": "Company",
+    "legal": "Legal",
+    "copyright": "© 2026 AI Rank Rocket. All rights reserved."
+  },
+  "language": {
+    "title": "Language",
+    "en": "🇺🇸 English",
+    "zh": "🇨🇳 中文",
+    "fr": "🇫🇷 Français",
+    "ja": "🇯🇵 日本語",
+    "ko": "🇰🇷 한국어",
+    "es": "🇪🇸 Español",
+    "hi": "🇮🇳 हिंदी",
+    "ar": "🇸🇦 العربية"
+  }
+}

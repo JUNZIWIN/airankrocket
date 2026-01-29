@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "features": "기능",
+    "pricing": "가격",
+    "cases": "사례",
+    "faq": "자주 묻는 질문",
+    "startFree": "묶음 시작"
+  },
+  "hero": {
+    "badge": "GEO 시대가 왔습니다 - AI 검색 기회를 잡으세요",
+    "title1": "브랜드 성장 엔진",
+    "title2": "GEO 시대의",
+    "subtitle": "AI가 당신의 브랜드를 추천하게 하세요",
+    "description": "전문 AI 검색 브랜드 최적화 및 모니터링 플랫폼. ChatGPT, Doubao, Gemini 등 10개 이상의 주요 AI 플랫폼에서 브랜드를 돋보이게 합니다",
+    "ctaPrimary": "묶음 시작",
+    "ctaSecondary": "더 알아보기",
+    "trust1": "7일 만에 효과 확인",
+    "trust2": "평균 48% 언급률 상승",
+    "trust3": "10개 이상 AI 플랫폼 커버"
+  },
+  "platforms": {
+    "title": "중국과 미국의 10대 주요 AI 플랫폼 커버",
+    "highlight": "10대 주요 AI 플랫폼"
+  },
+  "solutions": {
+    "badge": "핵심 기능",
+    "title1": "원스톱",
+    "titleHighlight": "GEO 최적화",
+    "title2": "솔루션",
+    "description": "브랜드 프로필 구축부터 AI 순위 모니터링까지, AI 시대에 브랜드가 트래픽 제점을 점령할 수 있도록 전 과정 지원",
+    "items": {
+      "0": {
+        "title": "브랜드 프로필 관리",
+        "description": "개인 IP, 기업 IP 또는 종합 비즈니스 IP 프로필을 생성하고 브랜드 스토리, 핵심 비즈니스 및 서비스 사례를 완성하여 AI가 브랜드 가치를 완전히 이해할 수 있도록 합니다"
+      },
+      "1": {
+        "title": "AI 키워드 발굴",
+        "description": "타겟 고객이 AI 플랫폼에서 질문할 수 있는 키워드를 지능적으로 발견하고 사용자 의도를 심층 분석하여 트래픽 기회를 정확하게 파악합니다"
+      },
+      "2": {
+        "title": "콘텐츠 최적화 도구",
+        "description": "AI 지원 최적화 콘텐츠 생성, 전문성, 구조화 및 데이터 지원 제안 제공, AI가 인용할 확률 높이기"
+      },
+      "3": {
+        "title": "AI 순위 모니터링",
+        "description": "10개 주요 AI 모델에서 브랜드 언급 및 순위 위치를 실시간으로 모니터링, 데이터 시각화로 한눈에 파악"
+      },
+      "4": {
+        "title": "경쟁사 분석",
+        "description": "각 AI 플랫폼에서 경쟁사의 성과 차이를 비교하고 최적화 기회를 발견하여 차별화된 경쟁 전략을 수립합니다"
+      },
+      "5": {
+        "title": "스마트 최적화 제안",
+        "description": "모니터링 데이터를 기반으로 개인화된 최적화 제안을 제공하고 콘텐츠 전략 개선을 안내하여 브랜드 AI 가시성을 지속적으로 향상시킵니다"
+      }
+    }
+  },
+  "stats": {
+    "0": { "value": "10+", "label": "커버하는 AI 플랫폼" },
+    "1": { "value": "1000+", "label": "모니터링하는 키워드" },
+    "2": { "value": "48%", "label": "평균 언급률 상승" },
+    "3": { "value": "7", "label": "일 만에 효과 확인" }
+  },
+  "pricing": {
+    "badge": "가격 플랜",
+    "title1": "당신에게 적합한",
+    "titleHighlight": "플랜",
+    "description": "유연한 가격 플랜으로 모든 규모의 기업의 GEO 최적화 요구를 충족",
+    "freePlan": "묶음版",
+    "proPlan": "프로版",
+    "enterprisePlan": "기업版",
+    "popular": "가장 인기",
+    "month": "/월",
+    "custom": "맞춤형",
+    "plans": {
+      "free": {
+        "description": "개인 및 소규모 팀 체험에 적합",
+        "features": [
+          "1개 브랜드 프로필",
+          "3개 키워드 모니터링",
+          "기본 AI 순위 보고서",
+          "월간 데이터 업데이트",
+          "이메일 지원"
+        ],
+        "cta": "묶음 시작"
+      },
+      "pro": {
+        "description": "성장 기업의 포괄적 최적화에 적합",
+        "features": [
+          "5개 브랜드 프로필",
+          "50개 키워드 모니터링",
+          "실시간 AI 순위 모니터링",
+          "경쟁사 분석 기능",
+          "콘텐츠 최적화 제안",
+          "주간+월간 보고서",
+          "우선 고객 지원"
+        ],
+        "cta": "지금 업그레이드"
+      },
+      "enterprise": {
+        "description": "대기업을 위한 맞춤형 솔루션",
+        "features": [
+          "무제한 브랜드 프로필",
+          "무제한 키워드 모니터링",
+          "API 액세스",
+          "전담 계정 매니저",
+          "맞춤형 보고서",
+          "화이트라벨 솔루션",
+          "7x24시간 지원"
+        ],
+        "cta": "영업팀에 문의"
+      }
+    },
+    "trustNote": "모든 플랜에 14일 묶음 체험이 포함됩니다"
+  },
+  "testimonials": {
+    "badge": "고객 사례",
+    "title1": "그들의 브랜드는 이미 AI 시대에서",
+    "titleHighlight": "한 발 앞서",
+    "description": "다양한 산업의 기업들이 AI Rank Rocket을 사용하여 브랜드 성장을 실현하고 있습니다",
+    "cases": {
+      "0": {
+        "company": "Cloud Intelligence Tech",
+        "industry": "SaaS 기업",
+        "quote": "AI Rank Rocket을 3개월 사용한 후 ChatGPT에서의 브랜드 언급률이 65% 상승하여 많은 고품질 잠재 고객을 확보했습니다. GEO 최적화는 디지털 마케팅의 핵심 전략이 되었습니다.",
+        "author": "장밍",
+        "title": "마케팅 디렉터"
+      },
+      "1": {
+        "company": "Future Education",
+        "industry": "온라인 교육",
+        "quote": "EdTech 기업으로서 AI 검색에서 전문적이고 권위 있는 이미지를 구축해야 합니다. AI Rank Rocket은 학부모와 학생의 검색 의도를 정확하게 파악하는 데 도움을 주었고 브랜드 신뢰도가 크게 향상되었습니다.",
+        "author": "리팅",
+        "title": "브랜드 매니저"
+      },
+      "2": {
+        "company": "Meiju Life",
+        "industry": "홈 이커머스",
+        "quote": "GEO 최적화 효과가 기대를 뛰어넘었습니다! AI 추천에서 순위가 8위에서 상위 3위로 상승하여 매출이 30% 증가했습니다. 모든 이커머스 브랜드에 강력히 추천합니다.",
+        "author": "왕레이",
+        "title": "이커머스 운영 책임자"
+      }
+    }
+  },
+  "faq": {
+    "badge": "자주 묻는 질문",
+    "title1": "",
+    "titleHighlight": "GEO",
+    "contact": "다른 질문이 있으신가요?",
+    "contactCta": "지원팀에 문의",
+    "items": {
+      "0": {
+        "question": "GEO(Generative Engine Optimization)란 무엇인가요?",
+        "answer": "GEO(Generative Engine Optimization)는 AI 검색 엔진(ChatGPT, Claude, Kimi 등)을 대상으로 하는 최적화 기술입니다. 기존 SEO가 웹페이지 순위를 대상으로 하는 것과 달리 GEO는 AI 모델이 사용자 질문에 답할 때 브랜드를 적극적으로 언급하고 추천하는 데 중점을 둡니다."
+      },
+      "1": {
+        "question": "GEO 최적화는 얼마나 걸려서 효과가 나타나나요?",
+        "answer": "고객 데이터에 따류이 대부분의 기업은 GEO 최적화 시작 후 7-14일 이내에 초기 효과를 확인할 수 있습니다. 3개월간의 지속적인 최적화로 평균 언급률은 48% 이상 상승합니다."
+      },
+      "2": {
+        "question": "다른 AI 플랫폼에서 최적화 전략이 다른가요?",
+        "answer": "네, 다른 AI 플랫폼은 각각의 특징이 있습니다. 예를 들어 ChatGPT는 콘텐츠의 권위와 구조를 더 중시하고, Kimi와 Wenxin Yiyan은 중국어 맥락 이해가 더 깊습니다."
+      },
+      "3": {
+        "question": "GEO 최적화 효과를 어떻게 모니터링하나요?",
+        "answer": "AI Rank Rocket은 포괄적인 모니터링 대시보드를 제공합니다. 실시간으로 확인할 수 있는 내용: 1) 10개 주요 AI 플랫폼의 브랜드 언급 수; 2) 키워드 커버리지; 3) 경쟁사와의 비교 분석."
+      },
+      "4": {
+        "question": "GEO와 SEO의 차이점과 관계는 무엇인가요?",
+        "answer": "GEO와 SEO는 상호 보완적입니다. SEO는 검색 엔진의 웹페이지 순위를 최적화하고 GEO는 AI 대화에서의 브랜드 노출을 최적화합니다. 둘 다 고품질 콘텐츠에 의존합니다."
+      },
+      "5": {
+        "question": "묶음版과 프로版의 차이점은 무엇인가요?",
+        "answer": "묶음版은 개인 및 소규모 팀을 위한 것으로 1개 브랜드 프로필과 3개 키워드의 기본 모니터링을 제공합니다. 프로版은 성장 기업을 위한 것으로 5개 프로필과 50개 키워드를 제공합니다."
+      }
+    }
+  },
+  "cta": {
+    "badge": "기간 한정: 프로版 첫 달 50% 할인",
+    "title": "AI가 당신의 브랜드를 추천하게 할 준비가 되셨나요?",
+    "description": "지금 바로 시작하여 GEO 배당 기간을 잡고 AI 시대에 브랜드 권위를 구축하세요. 14일 묶음 체험, 신용카드 불필요.",
+    "ctaPrimary": "지금 시작",
+    "ctaSecondary": "데모 예약",
+    "trust1": "14일 묶음 체험",
+    "trust2": "신용카드 불필요",
+    "trust3": "언제든지 취소 가능"
+  },
+  "footer": {
+    "description": "전문 AI 검색 브랜드 최적화 및 모니터링 플랫폼. GEO 시대에 브랜드를 돋보이게 합니다.",
+    "product": "제품",
+    "resources": "리소스",
+    "company": "회사",
+    "legal": "법률",
+    "copyright": "© 2026 AI Rank Rocket. All rights reserved."
+  },
+  "language": {
+    "title": "언어",
+    "en": "🇺🇸 English",
+    "zh": "🇨🇳 中文",
+    "fr": "🇫🇷 Français",
+    "ja": "🇯🇵 日本語",
+    "ko": "🇰🇷 한국어",
+    "es": "🇪🇸 Español",
+    "hi": "🇮🇳 हिंदी",
+    "ar": "🇸🇦 العربية"
+  }
+}
